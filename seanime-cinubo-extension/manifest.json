@@ -1,0 +1,14 @@
+{
+    "id": "seanime-cinubo-provider",
+    "name": "Cinubo Anime Provider",
+    "description": "Custom source provider for Cinubo anime catalog, integrated with SeaAnime",
+    "version": "1.0.0",
+    "author": "Araxiel",
+    "type": "custom-source",
+    "language": "typescript",
+    "lang": "es",
+    "manifestURI": "raw.githubusercontent.com/Araxiel/seanime-cinubo-extension/main/manifest.json",
+    "payloadURI": "raw.githubusercontent.com/Araxiel/seanime-cinubo-extension/main/provider.ts",
+    "readme": "github.com/Araxiel/seanime-cinubo-extension/blob/main/README.md",
+    "notes": "Fetches anime from Cinubo.com and sorts by language (sub/dub/both)"
+}
