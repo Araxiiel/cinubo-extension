@@ -4,7 +4,7 @@
     "description": "Custom source provider for Cinubo anime catalog, integrated with SeaAnime",
     "version": "1.0.0",
     "author": "Araxiel",
-    "type": "custom-source",
+    "type": "online-streaming",
     "language": "javascript",
     "lang": "es",
     "manifestURI": "https://raw.githubusercontent.com/Araxiiel/cinubo-extension/main/seanime-cinubo-extension/manifest.json",
