@@ -3,7 +3,7 @@
     "name": "Cinubo Anime Provider",
     "description": "Custom source provider for Cinubo anime catalog, integrated with SeaAnime",
     "version": "1.0.0",
-    "author": "Araxiel",
+    "author": "Araxiiel",
     "type": "custom-source",
     "language": "typescript",
     "lang": "es",
