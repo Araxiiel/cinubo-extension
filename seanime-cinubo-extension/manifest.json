@@ -7,8 +7,8 @@
     "type": "custom-source",
     "language": "typescript",
     "lang": "es",
-    "manifestURI": "raw.githubusercontent.com/Araxiiel/seanime-cinubo-extension/main/manifest.json",
-    "payloadURI": "raw.githubusercontent.com/Araxiiel/seanime-cinubo-extension/main/provider.ts",
+    "manifestURI": "raw.githubusercontent.com/Araxiiel/cinubo-extension/refs/heads/main/seanime-cinubo-extension/manifest.json",
+    "payloadURI": "raw.githubusercontent.com/Araxiiel/cinubo-extension/refs/heads/main/seanime-cinubo-extension/provider.ts",
     "readme": "github.com/Araxiiel/seanime-cinubo-extension/blob/main/README.md",
     "notes": "Fetches anime from Cinubo.com and sorts by language (sub/dub/both)"
 }
